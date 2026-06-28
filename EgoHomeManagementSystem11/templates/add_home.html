@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Add Home</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#0f172a;
+    padding:20px;
+}
+
+.add-box{
+    width:500px;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:20px;
+    padding:35px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.3);
+    animation:fadeIn 0.8s ease;
+}
+
+h2{
+    text-align:center;
+    color:white;
+    margin-bottom:25px;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    margin:10px 0;
+    border:none;
+    border-radius:10px;
+    background:rgba(255,255,255,0.1);
+    color:white;
+    font-size:16px;
+}
+
+input::placeholder{
+    color:#cbd5e1;
+}
+
+input:focus{
+    outline:none;
+    border:1px solid #38bdf8;
+    box-shadow:0 0 15px rgba(56,189,248,0.5);
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#38bdf8;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#0284c7;
+    transform:translateY(-3px);
+}
+
+.back-btn{
+    background:#ef4444;
+}
+
+.back-btn:hover{
+    background:#dc2626;
+}
+
+a{
+    text-decoration:none;
+}
+
+.footer{
+    text-align:center;
+    color:#94a3b8;
+    margin-top:20px;
+    font-size:14px;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="add-box">
+
+    <div class="card">
+
+        <h2>🏠 Add Home Details</h2>
+
+        <form method="POST">
+
+            <input
+            type="text"
+            name="owner"
+            placeholder="Owner Name"
+            required>
+
+            <input
+            type="text"
+            name="address"
+            placeholder="Address"
+            required>
+
+            <input
+            type="number"
+            name="members"
+            placeholder="Family Members"
+            required>
+
+            <button type="submit">
+                💾 Save Home
+            </button>
+
+        </form>
+
+        <br>
+
+        <a href="/dashboard">
+            <button class="back-btn">
+                ⬅ Back Dashboard
+            </button>
+        </a>
+
+        <div class="footer">
+            © 2026 NGO Home Management System
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

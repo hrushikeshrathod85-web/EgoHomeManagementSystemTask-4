@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>View Home Details</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:#0f172a;
+    padding:30px;
+}
+
+.view-box{
+    width:95%;
+    margin:auto;
+}
+
+h1{
+    text-align:center;
+    color:white;
+    margin-bottom:30px;
+    font-size:42px;
+}
+
+.table-container{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(0,0,0,0.3);
+    animation:fadeIn 0.8s ease;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    color:white;
+}
+
+th{
+    background:rgba(56,189,248,0.3);
+    color:white;
+    padding:15px;
+}
+
+td{
+    padding:15px;
+    text-align:center;
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+tr:hover{
+    background:rgba(255,255,255,0.05);
+}
+
+button{
+    padding:10px 15px;
+    border:none;
+    border-radius:8px;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.edit-btn{
+    background:#38bdf8;
+}
+
+.edit-btn:hover{
+    background:#0284c7;
+    transform:translateY(-2px);
+}
+
+.delete-btn{
+    background:#ef4444;
+}
+
+.delete-btn:hover{
+    background:#dc2626;
+    transform:translateY(-2px);
+}
+
+.back-btn{
+    margin-top:20px;
+    background:#38bdf8;
+    padding:12px 20px;
+}
+
+.back-btn:hover{
+    background:#0284c7;
+    transform:translateY(-2px);
+}
+
+a{
+    text-decoration:none;
+}
+
+.footer{
+    text-align:center;
+    color:#94a3b8;
+    margin-top:25px;
+    font-size:14px;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="view-box">
+
+    <h1>🏠 Home Details</h1>
+
+    <div class="table-container">
+
+        <table>
+
+            <tr>
+                <th>ID</th>
+                <th>Owner</th>
+                <th>Address</th>
+                <th>Members</th>
+                <th>Edit</th>
+                <th>Delete</th>
+            </tr>
+
+            {% for home in homes %}
+
+            <tr>
+
+                <td>{{ home[0] }}</td>
+                <td>{{ home[1] }}</td>
+                <td>{{ home[2] }}</td>
+                <td>{{ home[3] }}</td>
+
+                <td>
+                    <a href="/edit/{{ home[0] }}">
+                        <button class="edit-btn">
+                            ✏️ Edit
+                        </button>
+                    </a>
+                </td>
+
+                <td>
+                    <a href="/delete/{{ home[0] }}">
+                        <button class="delete-btn">
+                            🗑 Delete
+                        </button>
+                    </a>
+                </td>
+
+            </tr>
+
+            {% endfor %}
+
+        </table>
+
+    </div>
+
+    <br>
+
+    <a href="/dashboard">
+        <button class="back-btn">
+            ⬅ Back Dashboard
+        </button>
+    </a>
+
+    <div class="footer">
+        © 2026 NGO Home Management System | Developed by Hrushikesh Rathod
+    </div>
+
+</div>
+
+</body>
+</html>

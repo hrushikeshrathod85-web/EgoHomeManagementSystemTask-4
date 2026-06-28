@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>NGO Home Management System</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:#0f172a;
+    padding:30px;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+    text-align:center;
+}
+
+.banner{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.4);
+    animation:fadeIn 1s ease;
+}
+
+h1{
+    color:white;
+    margin-top:25px;
+    font-size:45px;
+}
+
+.tagline{
+    color:#cbd5e1;
+    font-size:20px;
+    margin-top:10px;
+    margin-bottom:25px;
+}
+
+.info-box{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.15);
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.3);
+    animation:fadeIn 1s ease;
+}
+
+.info-box h2{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.info-box p{
+    color:#e2e8f0;
+    line-height:30px;
+    font-size:17px;
+}
+
+.button-box{
+    margin-top:30px;
+}
+
+button{
+    padding:14px 30px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    background:#38bdf8;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#0284c7;
+    transform:translateY(-3px);
+    box-shadow:0 0 20px rgba(56,189,248,0.5);
+}
+
+a{
+    text-decoration:none;
+}
+
+.footer{
+    text-align:center;
+    color:#94a3b8;
+    margin-top:30px;
+    font-size:14px;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <img
+    src="https://tse4.mm.bing.net/th/id/OIP.xBAWBflD-61jRhLLbGXZhQHaEU?pid=Api&P=0&h=180"
+    alt="NGO Banner"
+    class="banner">
+
+    <h1>🏠 NGO Home Management System</h1>
+
+    <p class="tagline">
+        Empowering Communities Through Better Home Management
+    </p>
+
+    <div class="info-box">
+
+        <h2>Welcome to NGO Home Management System</h2>
+
+        <p>
+            This system helps NGOs manage homes, beneficiaries,
+            donations, projects and organizational activities
+            efficiently. Register or Login to access the dashboard
+            and manage all NGO operations from one place.
+        </p>
+
+    </div>
+
+    <div class="button-box">
+
+        <a href="/register">
+            <button>📝 Register</button>
+        </a>
+
+        <a href="/login">
+            <button>🔐 Login</button>
+        </a>
+
+    </div>
+
+    <div class="footer">
+        © 2026 NGO Home Management System | Developed by Hrushikesh Rathod
+    </div>
+
+</div>
+
+</body>
+</html>
